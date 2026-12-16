@@ -1,1 +1,3 @@
-# Freshers-Agent
+# Nexora
+
+Freshers Job Tracker

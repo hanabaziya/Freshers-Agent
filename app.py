@@ -13,15 +13,15 @@ from database import create_database, save_job
 
 
 st.set_page_config(
-    page_title="Freshers Job Tracker",
+    page_title="Nexora",
     page_icon="💼",
     layout="wide"
 )
 
 create_database()
 
-st.title("💼 Freshers Job Tracker")
-st.write("InfoPark Job Notification Dashboard")
+st.title("Nexora")
+st.write("Freshers Job Tracker")
 
 st.divider()
 
